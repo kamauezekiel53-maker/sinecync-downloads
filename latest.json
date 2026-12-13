@@ -1,0 +1,8 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://github.com/kamauezekiel53-maker/sinecync-downloads/releases/download/v1.0.0/app-release.apk",
+  "sha256": "bff48e5ae7a204043d30a382f2a9807a4380d1bed25aed9b53ec32e5692cd02e",
+  "signingCertificateSha256": "43e95974606a50c1631003484903731ee9ff859c33f7f0fee6fd1d6495ed9332",
+  "releaseNotes": "Initial release of Sinecync"
+}
