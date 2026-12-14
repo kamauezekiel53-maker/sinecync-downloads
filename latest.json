@@ -1,8 +1,8 @@
 {
-    "versionCode":  3,
-    "versionName":  "1.2.0",
-    "apkUrl":  "https://github.com/kamauezekiel53-maker/sinecync-downloads/releases/download/v1.2.0/CineSync-1.2.0.apk",
-    "sha256":  "bff48e5ae7a204043d30a382f2a9807a4380d1bed25aed9b53ec32e5692cd02e",
+    "versionCode":  4,
+    "versionName":  "1.3.0",
+    "apkUrl":  "https://github.com/kamauezekiel53-maker/sinecync-downloads/releases/download/v1.3.0/app-release.apk",
+    "sha256":  "7dfe3b598f2ef146794c565b109ca097a5f5ef7c0c0ec5f89d05e7e3e4053666",
     "signingCertificateSha256":  "43e95974606a50c1631003484903731ee9ff859c33f7f0fee6fd1d6495ed9332",
-    "releaseNotes":  "CineSync 1.2.0"
+    "releaseNotes":  "CineSync 1.3.0: trailer playback improvements."
 }
